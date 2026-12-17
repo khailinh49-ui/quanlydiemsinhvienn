@@ -23,14 +23,14 @@ df["Tong_ket"] = (
 ).round(2)
 
 def xep_loai(diem):
-if diem >= 8.5:
-return "Giỏi"
-elif diem >= 7.0:
-return "Khá"
-elif diem >= 5.0:
-return "Trung bình"
-else:
-return "Yếu"
+ if diem >= 8.5:
+  return "Giỏi"
+ elif diem >= 7.0:
+  return "Khá"
+ elif diem >= 5.0:
+  return "Trung bình"
+ else:
+  return "Yếu"
 
 df["Xep_loai"] = df["Tong_ket"].apply(xep_loai)
 
